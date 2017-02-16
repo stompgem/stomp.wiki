@@ -26,7 +26,9 @@ To use this functionality, a number of environmental requirements exist.  A (pos
 
 ### Use Case 1
 
-    ssl_params = nil
+    # Using true or a SSLParams instance signals that the connection
+    # port on the broker is configured for SSL.
+    ssl_params = true # or: ssl_params = Stomp::SSLParams.new
 
 ### Use Case 2
 
